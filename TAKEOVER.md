@@ -1,3 +1,5 @@
+**RETIRED 15.11.2026: replaced by TERMUX_VOICE (voiced :8840 in Termux, repo markoboskoauroville/TERMUX_VOICE). Marko: "I definitely don't need two voice engines. I only need the latest one." / "We are quitting this thing which is putting pop ups with the subtitles." The app is uninstalled from the phones; do not build or install it again. Queen's `say on <phone>` and `phonesay` use TERMUX_VOICE now.**
+
 # TAKEOVER
 
 **State 7.11.2026, v1, installed and verified on the Nothing phone (A142, Android 16).** Read the skill first:
