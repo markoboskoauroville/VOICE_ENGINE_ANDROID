@@ -86,6 +86,10 @@ def main():
     text = pos[0]
     lang = pos[1] if len(pos) > 1 else "en"
     if lang not in ("hr", "en"): sys.exit("phonesay: language must be hr or en")
+    # 21.11.2026 VOICE ENGINE ON / OFF (Marko: "all session speaks or all sessions are quiet"): ~/.mantra/voice_engine_state
+    try: off = open(HOME + "/.mantra/voice_engine_state").read().strip().lower() == "off"
+    except OSError: off = False
+    if off: print("phonesay: VOICE ENGINE is OFF, silent"); return 0
     flag = HOME + "/.voice/recording.flag"       # silent while the Sound Recorder records
     if os.path.exists(flag):
         try:
