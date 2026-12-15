@@ -17,6 +17,7 @@ Marko, 13.11.2026: "a talking and listening kind of thing ... back-and-forth com
 """
 import json, os, secrets, socket, subprocess, sys, threading, time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+import os as _os; _os.environ["TAILSCALE_BE_CLI"] = "1"  # 15.12.2026: else the Tailscale binary may open a second menu-bar program
 
 HOME = os.path.expanduser("~")
 DIR = os.path.join(HOME, ".voice-replies")
